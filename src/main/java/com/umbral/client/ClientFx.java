@@ -14,7 +14,7 @@ import net.minecraft.util.RandomSource;
 
 /** Screen effects. Everything here stays inside the game. */
 public final class ClientFx {
-    private static final ResourceLocation[] FACE = fx("shadowface"), GRAB = fx("grab");
+    private static final ResourceLocation FACE = fx("shadowface"), GRAB = fx("grab");
     private static final ResourceLocation FIGURE =
             new ResourceLocation(UmbralMod.ID, "textures/entity/shadow0.png");
     private static final ResourceLocation HAND = fx("hand"), WHITE = fx("white");
